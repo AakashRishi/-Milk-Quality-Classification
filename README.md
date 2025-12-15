@@ -1,8 +1,8 @@
-🥛 Milk Quality Classification
+# 🥛 Milk Quality Classification
 
 Welcome to the Milk Quality Classification project! This project leverages machine learning to predict the quality of milk based on various features. 🚀
 
-🎯 Project Overview
+## 🎯 Project Overview
 
 In this project, we:
 
@@ -12,10 +12,14 @@ In this project, we:
 - 💾 Save Models: Save the trained models for future use.
 - 📥 Provide Download Option: Offer a way to download the saved model.
 
-📦 Setup
+## 🛠️ Dependencies
 
-1. Clone the Repository:
+The following Python libraries are used in this project:
 
-```bash
-git clone https://github.com/AakashRishi/milk-quality-prediction-ml.git
-cd milk-quality-prediction-ml
+- pandas 📊  
+- numpy 🔢  
+- matplotlib 📈  
+- seaborn 🌈  
+- scikit-learn 🤖  
+- tensorflow 🧠 (for Keras/TensorFlow models)  
+- joblib 🗄️  
